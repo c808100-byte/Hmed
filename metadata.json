@@ -1,0 +1,8 @@
+{
+  "name": "خطوة — متجر الأحذية الذكي",
+  "description": "متجر أحذية متكامل بالشيكل مع الدفع عبر جوال بي والمحفظة والتحويل البنكي وإرفاق صورة الإشعار وقوالب قابلة للتخصيص.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
